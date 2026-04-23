@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+agent_portfolio_tracker.xlsx
+.venv/
+.buildenv/
+build_exe/
+build_nuitka/
+build_private/
+dist_exe/
+dist_installer/
+*.spec
+*.log
+*.tmp
+nuitka-crash-report.xml
+AgentPortfolioTracker.egg-info/
